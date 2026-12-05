@@ -1,0 +1,20 @@
+{
+  "name": "starlette_problem",
+  "package": "starlette-problem",
+  "version": "1.0.0",
+  "title": "مكتبة starlette_problem — مكتبة starlette_problem للغة APL للغة APL",
+  "description": "مكتبة starlette_problem للغة APL. كلمات عربية للغة APL تلف حزمة starlette_problem.",
+  "entry": "starlette_problem_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "starlette-problem"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "starlette_problem"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-starlette_problem"
+}
